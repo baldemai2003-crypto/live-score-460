@@ -1,4 +1,5 @@
-name: Premier workflo
+name: Premier workflows
+
 on: push
 jobs:
   bonjour:
