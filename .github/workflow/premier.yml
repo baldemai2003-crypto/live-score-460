@@ -1,0 +1,11 @@
+name: premier wortlow
+on: push
+jobs:
+ bonjour:
+  runs-on: ubuntu-latest
+  steps:
+    -uses: action/checkout@v6
+    -name: dire bonjour
+     run: echo "bonjour depuiss githup action"
+    -name: dernier commit
+    run: git log --oneline -l
