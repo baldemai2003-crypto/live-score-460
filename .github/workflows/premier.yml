@@ -6,6 +6,6 @@ jobs:
   steps:
     -uses: action/checkout@v6
     -name: dire bonjour
-     run: echo "bonjour depuiss githup action"
+    run: echo "bonjour depuis Githup actions"
     -name: dernier commit
     run: git log --oneline -l
